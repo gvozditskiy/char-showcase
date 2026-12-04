@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - name: Architecture
+        run: |
+          python3 tool/check_deps.py . --config tool/arch_layers.json --fail-unused
+          python3 tool/check_di_access.py .
+          python3 tool/check_no_top_level.py .
+          python3 tool/check_ui_code.py .
+      - run: dart format --output=none --set-exit-if-changed lib test packages
+      - run: flutter analyze
+      - name: Tests
+        run: |
+          flutter test
+          for dir in $(find packages -name pubspec.yaml -not -path '*/build/*' -exec dirname {} \;); do
+            if [ -d "$dir/test" ]; then (cd "$dir" && flutter test) || exit 1; fi
+          done

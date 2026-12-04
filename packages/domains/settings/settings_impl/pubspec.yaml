@@ -1,0 +1,23 @@
+name: settings_impl
+description: Char settings domain implementation
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.10.0-0 <4.0.0"
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+    path: ../../../core
+  settings_api:
+    path: ../settings_api
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  settings_api_testing:
+    path: ../settings_api_testing
+  very_good_analysis: ^6.0.0

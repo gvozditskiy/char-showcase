@@ -1,0 +1,1 @@
+enum CharacterError { notFound, failed }

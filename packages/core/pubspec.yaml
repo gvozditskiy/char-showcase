@@ -1,0 +1,24 @@
+name: core
+description: Char core module
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.10.0-0 <4.0.0"
+resolution: workspace
+
+dependencies:
+  bloc: ^9.2.1
+  flutter:
+    sdk: flutter
+  get_it: ^9.3.0
+  logger: ^2.5.0
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  equatable: ^2.0.5
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.1
+  very_good_analysis: ^6.0.0

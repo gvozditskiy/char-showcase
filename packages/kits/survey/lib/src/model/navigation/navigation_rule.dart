@@ -1,0 +1,9 @@
+abstract interface class NavigationRule {
+  String? evaluate(Object? answer);
+}
+
+class NavigationRuleConfig {
+  const NavigationRuleConfig({this.rules});
+
+  final List<NavigationRule>? rules;
+}

@@ -1,0 +1,27 @@
+{
+  "layers": {
+    "app": [
+      "."
+    ],
+    "feature": [
+      "packages/features/*"
+    ],
+    "kit": [
+      "packages/kits/*"
+    ],
+    "domain_api": [
+      "packages/domains/*/*_api",
+      "packages/domains/*/*_api_testing"
+    ],
+    "domain_impl": [
+      "packages/domains/*/*_impl"
+    ],
+    "ui_kit": [
+      "packages/common_ui"
+    ],
+    "infra": [
+      "packages/core",
+      "packages/navigation"
+    ]
+  }
+}

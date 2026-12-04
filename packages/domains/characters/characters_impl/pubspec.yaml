@@ -1,0 +1,27 @@
+name: characters_impl
+description: Char characters domain implementation
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.10.0-0 <4.0.0"
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  characters_api:
+    path: ../characters_api
+  core:
+    path: ../../../core
+
+dev_dependencies:
+  characters_api_testing:
+    path: ../characters_api_testing
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^6.0.0
+
+flutter:
+  assets:
+    - assets/characters/

@@ -1,0 +1,30 @@
+name: rate_app
+description: Char rate app flow
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.10.0-0 <4.0.0"
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  core:
+    path: ../../core
+  survey:
+    path: ../../kits/survey
+  in_app_review: ^2.0.9
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  navigation:
+    path: ../../navigation
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.1
+  very_good_analysis: ^6.0.0
+
+flutter:
+  assets:
+    - assets/
